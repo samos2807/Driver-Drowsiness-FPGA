@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.bit
+*.h5
+*.pth
+*.jou
+*.log
+venv/
+.env
+.DS_Store
